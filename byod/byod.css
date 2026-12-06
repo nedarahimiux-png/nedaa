@@ -7,15 +7,15 @@
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid #dfe3ee;
+  border: 1px solid #e2e3e7;
   border-radius: 12px;
-  background: #fff;
+  background: #F7F4EE;
 }
 
 .byod-study .byod-shot figcaption {
   margin-top: var(--space-2);
   font-size: 0.875rem;
-  color: #5c647a;
+  color: #141210;
 }
 
 .byod-study .byod-split {
@@ -58,9 +58,9 @@
 .byod-study .byod-funnel {
   margin-top: var(--space-5);
   padding: var(--space-6);
-  border: 1px solid #dfe3ee;
+  border: 1px solid #e2e3e7;
   border-radius: 12px;
-  background: #fff;
+  background: #F7F4EE;
 }
 
 .byod-study .byod-funnel h3,
@@ -78,7 +78,7 @@
   padding: var(--space-3) var(--space-4);
   border-radius: 8px;
   color: #fff;
-  background: #0b1f5c;
+  background: #C8261A;
 }
 
 .byod-study .byod-bar + .byod-bar {
@@ -91,13 +91,13 @@
   font-weight: 400;
 }
 
-.byod-study .byod-bar.b2 { width: 59%; background: #2563eb; }
-.byod-study .byod-bar.b3 { width: 41%; background: #e9eefc; color: #0b1f5c; }
+.byod-study .byod-bar.b2 { width: 59%; background: #C8261A; }
+.byod-study .byod-bar.b3 { width: 41%; background: #F7F4EE; color: #C8261A; }
 
 .byod-study .byod-note {
   margin-top: var(--space-3);
   font-size: 0.875rem;
-  color: #5c647a;
+  color: #141210;
 }
 
 .byod-study .byod-steps {
@@ -109,9 +109,9 @@
 
 .byod-study .byod-steps > div {
   padding: var(--space-5);
-  border: 1px solid #dfe3ee;
+  border: 1px solid #e2e3e7;
   border-radius: 12px;
-  background: #fff;
+  background: #F7F4EE;
 }
 
 .byod-study .byod-compare {
@@ -124,7 +124,7 @@
 .byod-study .byod-compare .from {
   font-family: "Libre Baskerville", Georgia, serif;
   font-size: 2.5rem;
-  color: #8a91a6;
+  color: #141210;
   text-decoration: line-through;
 }
 
@@ -132,13 +132,13 @@
   font-family: "Libre Baskerville", Georgia, serif;
   font-size: 4rem;
   line-height: 1;
-  color: #1d4ed8;
+  color: #C8261A;
 }
 
 .byod-study .byod-steps small {
   display: block;
   margin-top: var(--space-2);
-  color: #5c647a;
+  color: #141210;
 }
 
 .byod-study .byod-journey {
@@ -161,7 +161,7 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
   font-weight: 700;
-  color: #1d4ed8;
+  color: #C8261A;
 }
 
 .byod-study .byod-journey .row-label {
@@ -174,10 +174,10 @@
   color: #fff;
 }
 
-.byod-study .byod-journey .cur { background: #1a2b52; color: #fff; }
-.byod-study .byod-journey .cur.row-label { background: #001447; }
-.byod-study .byod-journey .pro { background: #eaf1ff; color: #001447; }
-.byod-study .byod-journey .pro.row-label { background: #0a5cff; color: #fff; }
+.byod-study .byod-journey .cur { background: #C8261A; color: #fff; }
+.byod-study .byod-journey .cur.row-label { background: #C8261A; }
+.byod-study .byod-journey .pro { background: #F7F4EE; color: #C8261A; }
+.byod-study .byod-journey .pro.row-label { background: #C8261A; color: #fff; }
 
 .byod-study .byod-video {
   position: relative;
@@ -185,7 +185,7 @@
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: 14px;
-  background: #0b1f5c;
+  background: #C8261A;
 }
 
 .byod-study .byod-video video,
@@ -212,7 +212,7 @@
   padding: var(--space-5);
   text-align: center;
   color: #fff;
-  background: linear-gradient(180deg, rgba(11, 31, 92, 0.55), rgba(11, 31, 92, 0.85));
+  background: linear-gradient(180deg, rgb(200 38 26 / 55%), rgb(200 38 26 / 85%));
 }
 
 .byod-study .byod-video h3 {
@@ -225,7 +225,7 @@
 .byod-study .byod-video p {
   max-width: 560px;
   margin: 0;
-  color: #e4e8f4;
+  color: #F7F4EE;
 }
 
 .byod-study .byod-play {
@@ -234,8 +234,8 @@
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: #fff;
-  color: #1d4ed8;
+  background: #F7F4EE;
+  color: #C8261A;
   font-size: 1.5rem;
   padding-left: 4px;
 }
@@ -244,13 +244,13 @@
   font-size: 0.75rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #cfd8f5;
+  color: #F7F4EE;
 }
 
 .byod-study .byod-link {
   display: inline-block;
   margin-top: var(--space-3);
-  color: #1d4ed8;
+  color: #C8261A;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -268,20 +268,20 @@
   font-size: 3.25rem;
   font-weight: 400;
   line-height: 1;
-  color: #1d4ed8;
+  color: #C8261A;
 }
 
 .byod-study .byod-stat span {
   display: block;
   margin-top: var(--space-2);
-  color: #3b4258;
+  color: #141210;
 }
 
 .byod-study .byod-quote {
   margin: var(--space-5) 0 0;
   padding: var(--space-5);
-  border-left: 3px solid #1d4ed8;
-  background: #f3f6fe;
+  border-left: 3px solid #C8261A;
+  background: #F7F4EE;
   border-radius: 0 12px 12px 0;
 }
 
@@ -297,7 +297,7 @@
   margin-top: var(--space-2);
   font-style: normal;
   font-size: 0.875rem;
-  color: #5c647a;
+  color: #141210;
 }
 
 .byod-study .byod-closing {
@@ -346,7 +346,7 @@
   display: inline-block;
   padding: 13px 26px;
   border-radius: 999px;
-  background: var(--spectrum-blue, #1d4ed8);
+  background: var(--spectrum-blue, #C8261A);
   color: #fff;
   font-weight: 600;
   text-decoration: none;
@@ -354,7 +354,7 @@
 
 .byod-study .byod-btn:hover,
 .byod-study .byod-btn:focus-visible {
-  background: #0b1f5c;
+  background: #C8261A;
 }
 
 .byod-study #prototype-video {
@@ -431,7 +431,7 @@
 .byod-study .spectrum-contribution p,
 .byod-study .spectrum-contribution li {
   margin: 0 0 var(--space-2);
-  color: #555b68;
+  color: #141210;
   font-size: 16px;
   line-height: 1.65;
 }
@@ -442,9 +442,9 @@
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid #dfe3ee;
+  border: 1px solid #e2e3e7;
   border-radius: 12px;
-  background: #fff;
+  background: #F7F4EE;
 }
 .byod-study .byod-steps-figure figcaption,
 .byod-study .byod-caption {
@@ -452,7 +452,7 @@
   font-family: var(--spectrum-sans);
   font-size: 16px;
   line-height: 1.65;
-  color: #555b68;
+  color: #141210;
 }
 
 .byod-study .byod-directions { margin-top: var(--space-6); }
@@ -462,9 +462,9 @@
   overflow: hidden;
   touch-action: pan-y;
   scrollbar-width: none;
-  border: 1px solid #dfe3ee;
+  border: 1px solid #e2e3e7;
   border-radius: 12px;
-  background: #fff;
+  background: #F7F4EE;
 }
 .byod-study .byod-carousel-track::-webkit-scrollbar { display: none; }
 .byod-study .byod-slide { flex: 0 0 100%; margin: 0; scroll-snap-align: center; }
@@ -479,9 +479,9 @@
 .byod-study .byod-carousel-controls button {
   width: 40px;
   height: 40px;
-  border: 1px solid #dfe3ee;
+  border: 1px solid #e2e3e7;
   border-radius: 50%;
-  background: #fff;
+  background: #F7F4EE;
   color: inherit;
   font-size: 18px;
   cursor: pointer;

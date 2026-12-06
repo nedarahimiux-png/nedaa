@@ -8,11 +8,10 @@
       content="Learn about Neda Rahimi: a product designer, curious creative, and photographer who is always looking at the details."
     >
     <title>About Me | Neda Rahimi</title>
-    <link rel="preload" href="assets/neda-wordmark.png" as="image">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="stylesheet" href="styles.css?v=43">
-    <link rel="stylesheet" href="about.css?v=25">
+    <link rel="stylesheet" href="styles.css?v=75">
+    <link rel="stylesheet" href="about.css?v=29">
     <script>document.documentElement.classList.add("ab-js");</script>
     <script src="site.js" defer></script>
     <script src="cursor.js" defer></script>
@@ -22,12 +21,11 @@
   <body class="ab-page">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href="index.html#top" aria-label="Neda Rahimi home">
-        <img src="assets/neda-wordmark-nav.png" alt="">
-      </a>
+      <a class="brand" href="index.html#top" aria-label="Neda Rahimi home">Neda Rahimi</a>
+      <p class="header-tagline">UX &amp; Product Designer · Strategist</p>
       <nav class="top-nav" aria-label="Main navigation">
-        <a href="about.html" aria-current="page">About Me</a>
-        <a href="index.html#projects">Portfolio</a>
+        <a href="index.html#projects">Work</a>
+        <a href="about.html" aria-current="page">About</a>
         <a href="Rahimi%20Neda%20Resume.pdf" target="_blank" rel="noopener">Resume</a>
       </nav>
     </header>
@@ -74,58 +72,29 @@
         </div>
       </section>
 
-      <!-- 03 · When I'm not designing (sticky, scroll-driven) -->
-      <section class="ab-wnd" aria-labelledby="wnd-title" data-journal>
-        <div class="ab-wnd-track">
-          <div class="ab-wnd-sticky">
-            <div class="ab-wnd-side">
-              <h2 id="wnd-title">When I’m not <em>designing</em> I’m…</h2>
-              <ol class="ab-wnd-nav">
-                <li><button type="button" data-go="0" aria-current="true">Going somewhere new</button></li>
-                <li><button type="button" data-go="1">Eating &amp; walking</button></li>
-                <li><button type="button" data-go="2">Taking picz &amp; seeing art</button></li>
-              </ol>
-            </div>
+      <!-- 03 · When I'm not designing -->
+      <section class="ab-wnd" aria-labelledby="wnd-title">
+        <div class="ab-wnd-inner">
+          <h2 class="ab-wnd-title" id="wnd-title">When I’m not <em>designing</em> I’m…</h2>
+          <div class="ab-wnd-grid">
+            <article class="ab-wnd-card" aria-labelledby="wnd-going-title">
+              <h3 id="wnd-going-title">Going somewhere new</h3>
+              <p>I love going to new places! I love the feeling of going somewhere new and realizing how similar we all are.</p>
+              <img src="assets/aboutme/GoingSomewhereNew.jpg" alt="Neda in a Paris rooftop overlook with the Eiffel Tower behind her" loading="lazy">
+            </article>
 
-            <div class="ab-wnd-panels">
-              <article class="ab-panel is-active" data-panel="0" aria-label="Going somewhere new">
-                <div class="ab-panel-photos ab-m-1">
-                  <img class="m-a" src="assets/aboutme/GoingSomewhereNew.jpg" alt="Neda in a Paris rooftop overlook with the Eiffel Tower behind her" loading="lazy">
-                  <img class="m-b" src="assets/aboutme/GoingSomewhereNew2.jpg" alt="Neda and a friend seated on the mosaic benches of Park Güell" loading="lazy">
-                  <img class="m-c" src="assets/aboutme/GoingSomewhereNew3.jpg" alt="Neda in front of the Sagrada Família in Barcelona" loading="lazy">
-                </div>
-                <div class="ab-panel-text">
-                  <h3>Going somewhere new</h3>
-                  <p>I love going to new places! I love the feeling of going somewhere new and realizing how similar we all are.</p>
-                </div>
-              </article>
+            <article class="ab-wnd-card" aria-labelledby="wnd-eating-title">
+              <h3 id="wnd-eating-title">Eating &amp; walking</h3>
+              <p>The best part about living in NYC is the food and living in a walkable city! Trust me I take advantage.</p>
+              <img src="assets/aboutme/EatingandWalking.jpg" alt="Neda and a friend in a restaurant booth above the city lights" loading="lazy">
+            </article>
 
-              <article class="ab-panel" data-panel="1" aria-label="Eating and walking">
-                <div class="ab-panel-photos ab-m-2">
-                  <img class="m-a" src="assets/aboutme/EatingandWalking.jpg" alt="Neda and a friend in a restaurant booth above the city lights" loading="lazy">
-                  <img class="m-b" src="assets/aboutme/EatingandWalking2.jpg" alt="A woman walking through a park toward the lower Manhattan skyline" loading="lazy">
-                  <img class="m-c" src="assets/aboutme/EatingandWalking3.jpg" alt="Neda smiling and eating a cup of fruit on a New York sidewalk" loading="lazy">
-                  <img class="m-d" src="assets/aboutme/EatingandWalking4.jpg" alt="A plate of French toast with berries and chocolate" loading="lazy">
-                </div>
-                <div class="ab-panel-text">
-                  <h3>Eating &amp; walking</h3>
-                  <p>The best part about living in NYC is the food and living in a walkable city! Trust me I take advantage.</p>
-                </div>
-              </article>
-
-              <article class="ab-panel" data-panel="2" aria-label="Taking picz and seeing art">
-                <div class="ab-panel-photos ab-m-3">
-                  <img class="m-a" src="assets/aboutme/TakingPiczAndSeeingArt.jpg" alt="Sea lions resting on a rocky shore beside the ocean" loading="lazy">
-                  <img class="m-b" src="assets/aboutme/TakingPiczAndSeeingArt2.jpg" alt="A gallery wall covered in small black and white photographs" loading="lazy">
-                  <img class="m-c" src="assets/aboutme/TakingPiczAndSeeingArt3.jpg" alt="A painting of a ballerina in a colorful tutu on a gallery wall" loading="lazy">
-                </div>
-                <div class="ab-panel-text">
-                  <h3>Taking picz &amp; seeing art</h3>
-                  <p>Photography gives me a reason to slow down and pay attention. And I love viewing other people’s art (all forms) and finding meaning in it.</p>
-                  <a class="ab-link" href="https://www.instagram.com/nedarahimiphoto/" target="_blank" rel="noreferrer">More photography on Instagram <span aria-hidden="true">↗</span></a>
-                </div>
-              </article>
-            </div>
+            <article class="ab-wnd-card" aria-labelledby="wnd-art-title">
+              <h3 id="wnd-art-title">Taking picz &amp; seeing art</h3>
+              <p>Photography gives me a reason to slow down and pay attention. And I love viewing other people’s art (all forms) and finding meaning in it.</p>
+              <img src="assets/aboutme/TakingPiczAndSeeingArt.jpg" alt="Sea lions resting on a rocky shore beside the ocean" loading="lazy">
+              <a class="ab-link" href="https://www.instagram.com/nedarahimiphoto/" target="_blank" rel="noreferrer">More photography on Instagram <span aria-hidden="true">↗</span></a>
+            </article>
           </div>
         </div>
       </section>
