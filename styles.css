@@ -2422,7 +2422,7 @@ h6,
 
 .home-page .projects > .section-title > span {
   grid-column: 1;
-  text-align: center;
+  text-align: left;
 }
 
 @media (max-width: 900px) {
@@ -2430,7 +2430,7 @@ h6,
     display: block;
     width: min(100%, 500px);
     margin: 0 0 52px;
-    text-align: center;
+    text-align: left;
   }
 }
 
