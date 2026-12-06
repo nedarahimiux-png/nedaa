@@ -1935,7 +1935,6 @@ h6,
   border: 0;
   border-bottom: 1px solid rgb(20 18 16 / 75%);
   box-shadow: none;
-  padding-top: 30px;
   transform: translateZ(0);
 }
 
@@ -1946,7 +1945,6 @@ h6,
 @media (max-width: 820px) {
   .site-header {
     height: 76px;
-    padding-top: 12px;
   }
 
   .home-page .site-header {
@@ -2412,3 +2410,32 @@ h6,
 /* Home: double the space between the last case study and the footer */
 .home-page .projects { padding-bottom: 48px; }
 .home-page .site-footer { margin-top: 48px; }
+
+.home-page .projects > .section-title {
+  display: grid;
+  width: min(100%, 1320px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  column-gap: clamp(48px, 7vw, 104px);
+  margin: 0 auto 52px;
+  text-align: left;
+}
+
+.home-page .projects > .section-title > span {
+  grid-column: 1;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .home-page .projects > .section-title {
+    display: block;
+    width: min(100%, 500px);
+    margin: 0 0 52px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-page .projects > .section-title {
+    margin-bottom: 30px;
+  }
+}
