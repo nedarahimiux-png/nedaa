@@ -1233,6 +1233,10 @@ figcaption {
 .ab-intro-right p {
   margin: 0 0 24px;
 }
+.ab-intro-copy p:last-child,
+.ab-intro-right p:last-child {
+  margin-bottom: 0;
+}
 .ab-intro-right {
   grid-column: 2;
   grid-row: 2;
@@ -1393,8 +1397,8 @@ figcaption {
 }
 
 .ab-wnd {
-  padding: clamp(56px, 8vw, 112px) var(--ab-pad);
-  padding-top: clamp(24px, 3vw, 40px);
+  padding: clamp(40px, 5vw, 72px) var(--ab-pad);
+  padding-bottom: 0;
 }
 
 .ab-wnd-inner {
