@@ -1191,10 +1191,15 @@ figcaption {
 .ab-intro {
   display: grid;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
-  gap: clamp(32px, 6vw, 120px);
-  margin: clamp(32px, 4vw, 72px) var(--ab-pad) clamp(24px, 3vw, 48px);
+  column-gap: clamp(32px, 6vw, 120px);
+  margin: clamp(32px, 4vw, 72px) var(--ab-pad) 0;
+}
+.ab-intro-left {
+  display: contents;
 }
 .ab-intro-title {
+  grid-column: 1;
+  grid-row: 1;
   max-width: 12em;
   margin: 0 0 clamp(20px, 2vw, 36px);
   font-family: var(--ab-sans) !important;
@@ -1220,12 +1225,17 @@ figcaption {
   letter-spacing: -0.02em;
   line-height: 1.25;
 }
+.ab-intro-copy {
+  grid-column: 1;
+  grid-row: 2;
+}
 .ab-intro-copy p,
 .ab-intro-right p {
   margin: 0 0 24px;
 }
 .ab-intro-right {
-  padding-top: clamp(120px, 9.5vw, 190px);
+  grid-column: 2;
+  grid-row: 2;
 }
 
 /* Quote */
@@ -1264,11 +1274,12 @@ figcaption {
 @media (max-width: 900px) {
   .ab-intro {
     grid-template-columns: 1fr;
-    gap: 24px;
+    row-gap: 24px;
     margin-top: 120px;
   }
   .ab-intro-right {
-    padding-top: 0;
+    grid-column: 1;
+    grid-row: 3;
   }
 }
 
@@ -1383,6 +1394,7 @@ figcaption {
 
 .ab-wnd {
   padding: clamp(56px, 8vw, 112px) var(--ab-pad);
+  padding-top: clamp(24px, 3vw, 40px);
 }
 
 .ab-wnd-inner {
