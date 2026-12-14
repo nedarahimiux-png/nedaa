@@ -1197,7 +1197,7 @@ figcaption {
 .ab-intro-title {
   max-width: 12em;
   margin: 0 0 clamp(20px, 2vw, 36px);
-  font-family: var(--ab-sans);
+  font-family: var(--ab-sans) !important;
   font-size: clamp(36px, 4.2vw, 72px);
   font-weight: 500;
   letter-spacing: -0.035em;
