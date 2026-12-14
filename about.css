@@ -4,6 +4,7 @@
   --ab-ink: #141210;
   --ab-muted: #141210;
   --ab-serif: "Libre Baskerville", Georgia, serif;
+  --ab-section-gap: calc(clamp(40px, 5vw, 72px) + 96px);
   --ab-pad: max(6vw, calc((100vw - 1360px) / 2));
   background: var(--paper);
 }
@@ -1244,7 +1245,7 @@ figcaption {
 
 /* Quote */
 .ab-quote {
-  padding-top: clamp(56px, 6vw, 96px);
+  padding-top: var(--ab-section-gap);
   background-color: var(--paper);
   text-align: left;
 }
@@ -1280,6 +1281,10 @@ figcaption {
 .ab-page .ab-love h2 em { font-family: var(--ab-serif) !important; font-weight: 400 !important; font-style: italic !important; color: var(--blue) !important; }
 
 @media (max-width: 900px) {
+  .ab-page {
+    --ab-section-gap: calc(clamp(40px, 5vw, 72px) + 64px);
+  }
+
   .ab-intro {
     grid-template-columns: 1fr;
     row-gap: 24px;
@@ -1401,7 +1406,7 @@ figcaption {
 }
 
 .ab-wnd {
-  padding: clamp(56px, 6vw, 96px) var(--ab-pad);
+  padding: var(--ab-section-gap) var(--ab-pad);
   padding-bottom: 0;
 }
 
