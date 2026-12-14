@@ -1243,7 +1243,11 @@ figcaption {
 }
 
 /* Quote */
-.ab-quote { background-color: var(--paper); text-align: left; }
+.ab-quote {
+  padding-top: clamp(56px, 6vw, 96px);
+  background-color: var(--paper);
+  text-align: left;
+}
 .ab-quote-eyebrow {
   margin: 0 0 20px;
   color: var(--blue);
@@ -1397,7 +1401,7 @@ figcaption {
 }
 
 .ab-wnd {
-  padding: clamp(40px, 5vw, 72px) var(--ab-pad);
+  padding: clamp(56px, 6vw, 96px) var(--ab-pad);
   padding-bottom: 0;
 }
 
