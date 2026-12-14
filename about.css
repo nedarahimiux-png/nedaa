@@ -1187,6 +1187,43 @@ figcaption {
   .ab-love-stage { max-width: 300px; }
 }
 
+/* About introduction */
+.ab-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
+  gap: clamp(32px, 6vw, 120px);
+  margin: clamp(32px, 4vw, 72px) var(--ab-pad) clamp(72px, 8vw, 128px);
+}
+.ab-intro-title {
+  max-width: 12em;
+  margin: 0 0 clamp(20px, 2vw, 36px);
+  font-family: var(--ab-sans);
+  font-size: clamp(36px, 4.2vw, 72px);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+.ab-intro-title em {
+  color: var(--blue);
+  font-family: var(--ab-serif);
+  font-weight: 400;
+}
+.ab-intro-copy,
+.ab-intro-right {
+  color: var(--ab-ink);
+  font-family: var(--ab-sans);
+  font-size: clamp(18px, 1.55vw, 30px);
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+.ab-intro-copy p,
+.ab-intro-right p {
+  margin: 0 0 24px;
+}
+.ab-intro-right {
+  padding-top: clamp(120px, 9.5vw, 190px);
+}
+
 /* Quote */
 .ab-quote { background-color: var(--paper); text-align: left; }
 .ab-quote-eyebrow {
@@ -1219,6 +1256,30 @@ figcaption {
 }
 .ab-page .ab-love h2 { font-family: var(--ab-sans) !important; font-weight: 500 !important; }
 .ab-page .ab-love h2 em { font-family: var(--ab-serif) !important; font-weight: 400 !important; font-style: italic !important; color: var(--blue) !important; }
+
+@media (max-width: 900px) {
+  .ab-intro {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 120px;
+  }
+  .ab-intro-right {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .ab-intro {
+    margin-bottom: 72px;
+  }
+  .ab-intro-title {
+    font-size: clamp(36px, 9vw, 52px);
+  }
+  .ab-intro-copy,
+  .ab-intro-right {
+    font-size: 18px;
+  }
+}
 
 /* small screens: hero + story recomposed */
 @media (max-width: 900px) {
