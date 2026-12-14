@@ -1192,7 +1192,7 @@ figcaption {
   display: grid;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.9fr);
   gap: clamp(32px, 6vw, 120px);
-  margin: clamp(32px, 4vw, 72px) var(--ab-pad) clamp(72px, 8vw, 128px);
+  margin: clamp(32px, 4vw, 72px) var(--ab-pad) clamp(24px, 3vw, 48px);
 }
 .ab-intro-title {
   max-width: 12em;
@@ -1208,11 +1208,15 @@ figcaption {
   font-family: var(--ab-serif);
   font-weight: 400;
 }
+.ab-intro-punctuation {
+  color: var(--blue);
+}
 .ab-intro-copy,
 .ab-intro-right {
   color: var(--ab-ink);
   font-family: var(--ab-sans);
-  font-size: clamp(18px, 1.55vw, 30px);
+  font-size: clamp(16px, 1.25vw, 24px);
+  font-weight: 300;
   letter-spacing: -0.02em;
   line-height: 1.25;
 }
@@ -1269,15 +1273,8 @@ figcaption {
 }
 
 @media (max-width: 600px) {
-  .ab-intro {
-    margin-bottom: 72px;
-  }
   .ab-intro-title {
     font-size: clamp(36px, 9vw, 52px);
-  }
-  .ab-intro-copy,
-  .ab-intro-right {
-    font-size: 18px;
   }
 }
 
